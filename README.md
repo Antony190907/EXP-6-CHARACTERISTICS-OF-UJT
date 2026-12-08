@@ -20,12 +20,16 @@ When the device is turned on, holes move from emitter to base resulting in a cur
 
 # CIRCUIT DIAGRAM
 
-<img width="1569" height="1599" alt="image" src="https://github.com/user-attachments/assets/382a36f3-c6e7-4fd6-8565-6455ffc08192" />
+<img width="1020" height="499" alt="image" src="https://github.com/user-attachments/assets/75968c26-76d3-4958-bf2a-e66950bed920" />
+
 
 
 Reference circuit diagram reproduced from the supplied record.
 
 # UJT EQUIVALENT CIRCUIT
+
+<img width="811" height="443" alt="image" src="https://github.com/user-attachments/assets/40041118-7019-4945-b366-acd7fe2828ea" />
+
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
 
 # UJT CHARACTERISTIC CURVE
